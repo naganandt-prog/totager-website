@@ -53,6 +53,12 @@ h1 em,h2 em{font-style:normal;color:var(--terra)}
 .ph.tall{min-height:440px}
 .ph::before{content:"\25A1  "}
 
+/* project images */
+.card-img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--sand)}
+.card .meta{margin-top:6px;font-size:13.5px;letter-spacing:.5px;color:var(--clay)}
+.hero-img{display:block;width:100%;height:520px;object-fit:cover;object-position:center 60%;border-radius:2px;background:var(--basalt)}
+@media (max-width:760px){.hero-img{height:320px}}
+
 /* cards */
 .card{background:var(--white);border-radius:2px;overflow:hidden;display:flex;flex-direction:column}
 .card .body{padding:20px 22px 24px}
