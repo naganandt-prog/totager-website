@@ -95,7 +95,6 @@ h1 em,h2 em{font-style:normal;color:var(--terra)}
 .chip[aria-pressed="true"]{background:var(--basalt);color:var(--lime)}
 
 /* kannada */
-.kn{font-family:"Noto Sans Kannada","Tunga",Nirmala UI,var(--font)}
 
 /* contact */
 .contact-list{list-style:none;padding:0;margin:0;font-size:18px}
