@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://totager.in/sitemap.xml
