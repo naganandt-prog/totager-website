@@ -135,3 +135,5 @@ h1 em,h2 em{font-style:normal;color:var(--terra)}
   section{padding:56px 0}
   .ph.tall{min-height:280px}
 }
+
+.award-img{display:block;width:100%;max-width:460px;aspect-ratio:4/5;object-fit:cover;border-radius:2px;margin:0 auto}
