@@ -190,3 +190,13 @@ dialog.lb::backdrop{background:#16131180;backdrop-filter:blur(3px)}
 
 /* readable on the cream form */
 #enquiry .note,#enquiry .ok{color:var(--soft)}
+
+/* says whether a picture is a render, a drawing or a photo */
+.card .im,.phero .pic{position:relative}
+.kind{position:absolute;left:10px;bottom:10px;z-index:2;background:#2B2724e6;color:var(--cream);font:500 13px/1.3 Inter;padding:4px 9px;border-radius:4px}
+.door .kind{left:16px;top:46px;bottom:auto}
+/* phone doors: dark enough behind the text on pale buildings */
+@media(max-width:760px){.door::after{background:linear-gradient(180deg,#1d191700 10%,#1d1917a6 42%,#1d1917de 74%,#1d1917eb)}.door .kind{left:auto;right:16px;top:14px}}
+.slides figcaption em{font-style:normal}
+@media(max-width:560px){.slides figcaption span{display:none}.slides figcaption em{display:block}}
+@media(max-width:370px){.dots{bottom:62px}}
